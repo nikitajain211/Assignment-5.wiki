@@ -14,3 +14,10 @@ To know more visit:
 1. Visit [Wordpress.com](https://wordpress.com/create-website/?aff=58022&cmp_id=9808156547&adg_id=98727271423&kwd=wordpress%20website&device=c)
 2. Click on **Start your website**
 
+![wordpress compage](https://user-images.githubusercontent.com/90129714/132186160-07bfe3f1-2f83-49cd-b039-097a3ce77851.png)
+
+3. Enter your Email address.
+4. Choose a user name.
+5. Create a password.
+6. Click on **Create Your Account**.
+
