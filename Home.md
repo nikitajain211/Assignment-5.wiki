@@ -21,3 +21,10 @@ To know more visit:
 5. Create a password.
 6. Click on **Create Your Account**.
 
+![Screenshot_2](https://user-images.githubusercontent.com/90129714/132187059-5c94195c-16f5-41b2-a0fa-83b1ad1abb2d.png)
+
+## How to choose a Domain Name
+
+1. On the next screen, enter your site name or any keyword which are short and memorable to get started.
+2. Choose the free name from the suggested ones.
+
