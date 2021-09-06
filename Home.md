@@ -38,3 +38,9 @@ To know more visit:
 
 5. Now complete the checkpoints listed under Site Setup before moving forward.
 
+![Screenshot_5](https://user-images.githubusercontent.com/90129714/132189606-24b3e855-87d2-4ea0-ac6c-58c083ebf9de.png)
+
+## Pick a Name of your Site
+
+1. Click on Name your Site.
+
