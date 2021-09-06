@@ -190,6 +190,7 @@ Now that you have work around your Dashboard, let's choose a theme.
 
 1. From Dashboard, navigate to **Appearance>Themes**.
 
+![SS 16 copy](https://user-images.githubusercontent.com/90129714/132209873-140bccd3-7bde-41f1-9a9a-7bc0c4ff3475.png)
 
 
 
@@ -197,7 +198,7 @@ Now that you have work around your Dashboard, let's choose a theme.
 
 3. Click on the **Customize** button and make changes accordingly to your theme.
 
-![SS 17](https://user-images.githubusercontent.com/90129714/132202183-40d890bd-6f91-4f9b-8bac-f0791c99c998.png)
+
 
 
 
