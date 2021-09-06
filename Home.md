@@ -101,7 +101,7 @@ To know more visit:
 
 2. Choose **Add new page**.
 
-
+![SS 8 copy](https://user-images.githubusercontent.com/90129714/132207807-40b82a6d-fd41-4c36-a4f0-92f190bacba1.png)
 
 
 3. Select a layout of your choice or else a blank page.
@@ -121,7 +121,7 @@ To know more visit:
 
 2. Click on **Create New Menu** and give a name and location to your menu.
 
-![SS 12](https://user-images.githubusercontent.com/90129714/132196459-66d92d39-66f3-4e80-a009-8616cf46023d.png)
+
 
 
 3. Click on **Next**.
