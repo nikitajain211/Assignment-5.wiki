@@ -126,6 +126,10 @@ Now that you have work around your Dashboard, let's choose a theme.
 
 1. From Dashboard, navigate to **Appearance>Themes**.
 
+![SS 16](https://user-images.githubusercontent.com/90129714/132201748-2ec459eb-a4dc-439a-8ea9-b7f3f4ed0f46.png)
 
- where you can see the themes that are currently installed on your site. Now just click on the ‘Add New‘ button at the top.
+
+2. You can see the themes that are currently installed on your site.
+3. Click on **Customize** button.
+
 
