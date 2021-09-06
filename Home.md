@@ -47,5 +47,13 @@ To know more visit:
 ![Screenshot_6](https://user-images.githubusercontent.com/90129714/132190284-f97fa78d-0d13-4acb-b8da-3b563be87980.png)
 
 2. Enter a Site title.
-3. Click on *All done, Continue**, then *Save settings**.
+3. Click on **All done, Continue**, then **Save settings**.
+
+![SS 6](https://user-images.githubusercontent.com/90129714/132190807-f3c9a401-5771-4d72-9a31-e887fa0ac375.png)
+
+4. Finally click **Return to My Home**.
+
+
+## How to Create a Page
+
 
