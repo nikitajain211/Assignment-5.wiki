@@ -60,4 +60,10 @@ To know more visit:
 1. On the left side, under the site's dashboard, Click on **Pages**.
 2. Choose **Add new page**.
 
+![SS 8](https://user-images.githubusercontent.com/90129714/132192125-3684022a-549b-4828-b1f9-2bdf1173d83c.png)
+
+3. Select a layout of your choice or else a blank page.
+4. You can add content all you want and then press the ‘Publish’ button once you’re done.
+
+
 
