@@ -99,7 +99,9 @@ After that, add pages to your menu.
 2. click on 3 vertical dots on the right side of the page.
 3. Choose **Edit**.
 
+![SS 15](https://user-images.githubusercontent.com/90129714/132200293-c24b6ac1-3bc4-4249-8415-f8861c4ebb4c.png)
 
+4. Once editing done, click on **Update**.
 
 ## How to Create WordPress Posts
 
