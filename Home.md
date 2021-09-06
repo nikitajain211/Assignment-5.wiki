@@ -121,18 +121,19 @@ To know more visit:
 
 2. Click on **Create New Menu** and give a name and location to your menu.
 
+![SS 12 copy](https://user-images.githubusercontent.com/90129714/132208224-dcfd25e2-f59a-43f9-ae62-fdb52a1f78f8.png)
 
 
 
 3. Click on **Next**.
 
-After that, add pages to your menu.
+   After that, add pages to your menu.
 
 4. On the left panel, Click **Add items**
 
 5. Go to the **Pages** tab and tick the pages you want to add to the site’s menu.
 
-![SS 13](https://user-images.githubusercontent.com/90129714/132197806-aa01e2d5-a276-40a4-b776-237f6a2f51f7.png)
+
 
 
 6. Click on **Save Changes**.
