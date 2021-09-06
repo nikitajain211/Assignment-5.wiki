@@ -139,6 +139,7 @@ To know more visit:
 
 6. Click on **Save Changes**.
 
+![SS 14 copy](https://user-images.githubusercontent.com/90129714/132208796-8affb838-4cc3-46d1-a192-4e6f76ef3ede.png)
 
 
 
@@ -153,7 +154,6 @@ To know more visit:
 
 3. Choose **Edit**.
 
-![SS 15](https://user-images.githubusercontent.com/90129714/132200293-c24b6ac1-3bc4-4249-8415-f8861c4ebb4c.png)
 
 
 4. Once editing is done, click on **Update**.
