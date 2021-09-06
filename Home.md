@@ -86,12 +86,11 @@ To know more visit:
 
 3. Click on **All done, Continue**, then **Save settings**.
 
-
+![SS 6 copy](https://user-images.githubusercontent.com/90129714/132205538-09c0de46-3c9d-4bb4-8417-57b5341e300e.png)
 
 
 4. Finally click **Return to My Home**.
 
-![SS 7](https://user-images.githubusercontent.com/90129714/132191464-f14131f8-2e79-4621-9e43-049e5194a6e0.png)
 
 
 
