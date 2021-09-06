@@ -78,6 +78,10 @@ To know more visit:
 3. On the next page, you can add all kinds of content, including text, images, and more.
 4. Once done, click on the ‘Publish’ button on the top right.
 
+![SS 11](https://user-images.githubusercontent.com/90129714/132195191-d1f381ff-be7d-4111-bb7e-37dc4b044edb.png)
 
 
+## How to Create a Menu
+
+1. Go to **Appearance>Menus** from your dashboard.
 
