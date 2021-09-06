@@ -73,6 +73,10 @@ To know more visit:
 1. From your dashboard, click **Posts**.
 2. Now to create a new post, just click on the **Add new post**.
 
+![SS 10](https://user-images.githubusercontent.com/90129714/132194578-7c598b7e-3ae6-4574-a6dc-48a6f5c7cc1a.png)
+
+3. On the next page, you can add all kinds of content, including text, images, and more.
+4. Once done, click on the ‘Publish’ button on the top right.
 
 
 
