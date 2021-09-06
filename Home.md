@@ -198,6 +198,7 @@ Now that you have work around your Dashboard, let's choose a theme.
 
 3. Click on the **Customize** button and make changes accordingly to your theme.
 
+![SS 17 copy](https://user-images.githubusercontent.com/90129714/132209936-2ee7e6ce-5406-4c94-a400-45441f04f6f9.png)
 
 
 
