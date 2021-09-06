@@ -28,11 +28,13 @@ To know more visit:
 1. On the next screen, enter your site name or any keyword which are short and memorable to get started.
 2. Choose the free name from the suggested ones.
 
+![SS copy](https://user-images.githubusercontent.com/90129714/132203034-1a623cad-8af7-4a8c-90ed-23b0e3f6b8cf.png)
 
 
 3. Next to choose a free plan, click on **Start with a free site**.
 
-![SS 1](https://user-images.githubusercontent.com/90129714/132189087-946f368a-e94b-4fc8-9cec-0a21a3b62798.png)
+
+
 
 4. On the next page, your new site's dashboard will appear.
 
