@@ -53,7 +53,11 @@ To know more visit:
 
 4. Finally click **Return to My Home**.
 
+![SS 7](https://user-images.githubusercontent.com/90129714/132191464-f14131f8-2e79-4621-9e43-049e5194a6e0.png)
 
 ## How to Create a Page
+
+1. On the left side, under the site's dashboard, Click on **Pages**.
+2. Choose **Add new page**.
 
 
