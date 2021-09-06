@@ -178,6 +178,8 @@ To know more visit:
 
 4. Once done, click on the **Publish** button on the top right.
 
+![SS 11 copy](https://user-images.githubusercontent.com/90129714/132209529-113b7771-9c80-4933-b45f-e1008f59db69.png)
+
 
 
 
@@ -188,7 +190,7 @@ Now that you have work around your Dashboard, let's choose a theme.
 
 1. From Dashboard, navigate to **Appearance>Themes**.
 
-![SS 16](https://user-images.githubusercontent.com/90129714/132201748-2ec459eb-a4dc-439a-8ea9-b7f3f4ed0f46.png)
+
 
 
 2. You can see the themes that are currently installed on your site and choose one if you want.
