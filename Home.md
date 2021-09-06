@@ -133,12 +133,13 @@ To know more visit:
 
 5. Go to the **Pages** tab and tick the pages you want to add to the site’s menu.
 
+![SS 13 copy](https://user-images.githubusercontent.com/90129714/132208523-1fa5a0d1-7ace-427f-880c-a0638ad3a697.png)
 
 
 
 6. Click on **Save Changes**.
 
-![SS 14](https://user-images.githubusercontent.com/90129714/132198161-62585160-20c5-4597-9909-fd1d1981962e.png)
+
 
 
 7. You can drag and order the menu items as you want.
