@@ -91,6 +91,7 @@ To know more visit:
 
 4. Finally click **Return to My Home**.
 
+![SS 7 copy](https://user-images.githubusercontent.com/90129714/132205834-38fd48e5-3d08-4748-be41-2e186f6ad521.png)
 
 
 
