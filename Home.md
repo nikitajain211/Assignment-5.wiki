@@ -32,3 +32,9 @@ To know more visit:
 
 3. Next to choose a free plan, click on **Start with a free site**.
 
+![SS 1](https://user-images.githubusercontent.com/90129714/132189087-946f368a-e94b-4fc8-9cec-0a21a3b62798.png)
+
+4. On the next page, your new site's dashboard will appear.
+
+5. Now complete the checkpoints listed under Site Setup before moving forward.
+
