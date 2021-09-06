@@ -170,13 +170,15 @@ To know more visit:
 
 2. Now to create a new post, just click on the **Add new post**.
 
+![SS 10 copy](https://user-images.githubusercontent.com/90129714/132209441-df89810d-80e2-44e7-8337-30765ad6e608.png)
+
 
 
 3. On the next page, you can add all kinds of content, including text, images, and more.
 
 4. Once done, click on the **Publish** button on the top right.
 
-![SS 11](https://user-images.githubusercontent.com/90129714/132195191-d1f381ff-be7d-4111-bb7e-37dc4b044edb.png)
+
 
 
 Now that you have work around your Dashboard, let's choose a theme.
