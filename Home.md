@@ -101,7 +101,10 @@ After that, add pages to your menu.
 
 ![SS 15](https://user-images.githubusercontent.com/90129714/132200293-c24b6ac1-3bc4-4249-8415-f8861c4ebb4c.png)
 
-4. Once editing done, click on **Update**.
+4. Once editing is done, click on **Update**.
+
+![Screenshot_34](https://user-images.githubusercontent.com/90129714/132200718-5b8edcb3-e6b2-4022-af85-817f03aed939.png)
+
 
 ## How to Create WordPress Posts
 
@@ -114,3 +117,15 @@ After that, add pages to your menu.
 4. Once done, click on the ‘Publish’ button on the top right.
 
 ![SS 11](https://user-images.githubusercontent.com/90129714/132195191-d1f381ff-be7d-4111-bb7e-37dc4b044edb.png)
+
+
+Now that you have work around your Dashboard, let's choose a theme.
+
+
+## How to Customize a Theme
+
+1. From Dashboard, navigate to **Appearance>Themes**.
+
+
+ where you can see the themes that are currently installed on your site. Now just click on the ‘Add New‘ button at the top.
+
