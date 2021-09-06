@@ -44,3 +44,8 @@ To know more visit:
 
 1. Click on Name your Site.
 
+![Screenshot_6](https://user-images.githubusercontent.com/90129714/132190284-f97fa78d-0d13-4acb-b8da-3b563be87980.png)
+
+2. Enter a Site title.
+3. Click on *All done, Continue**, then *Save settings**.
+
