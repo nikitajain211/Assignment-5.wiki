@@ -28,7 +28,7 @@ To know more visit:
 1. On the next screen, enter your site name or any keyword which are short and memorable to get started.
 2. Choose the free name from the suggested ones.
 
-![SS](https://user-images.githubusercontent.com/90129714/132188342-50789b3d-abaa-4742-9328-8d7e800a1a2c.png)
+
 
 3. Next to choose a free plan, click on **Start with a free site**.
 
@@ -129,7 +129,8 @@ Now that you have work around your Dashboard, let's choose a theme.
 ![SS 16](https://user-images.githubusercontent.com/90129714/132201748-2ec459eb-a4dc-439a-8ea9-b7f3f4ed0f46.png)
 
 
-2. You can see the themes that are currently installed on your site.
-3. Click on **Customize** button.
+2. You can see the themes that are currently installed on your site and choose one if you want.
+3. Click on the **Customize** button and make changes accordingly to your theme.
 
+![SS 17](https://user-images.githubusercontent.com/90129714/132202183-40d890bd-6f91-4f9b-8bac-f0791c99c998.png)
 
