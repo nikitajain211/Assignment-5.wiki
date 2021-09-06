@@ -154,6 +154,8 @@ To know more visit:
 
 3. Choose **Edit**.
 
+![SS 15 copy](https://user-images.githubusercontent.com/90129714/132209149-e7d87740-b12d-4b67-a484-883c68fe2a5f.png)
+
 
 
 4. Once editing is done, click on **Update**.
@@ -168,7 +170,6 @@ To know more visit:
 
 2. Now to create a new post, just click on the **Add new post**.
 
-![SS 10](https://user-images.githubusercontent.com/90129714/132194578-7c598b7e-3ae6-4574-a6dc-48a6f5c7cc1a.png)
 
 
 3. On the next page, you can add all kinds of content, including text, images, and more.
