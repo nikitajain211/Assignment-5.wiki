@@ -28,3 +28,7 @@ To know more visit:
 1. On the next screen, enter your site name or any keyword which are short and memorable to get started.
 2. Choose the free name from the suggested ones.
 
+![SS](https://user-images.githubusercontent.com/90129714/132188342-50789b3d-abaa-4742-9328-8d7e800a1a2c.png)
+
+3. Next to choose a free plan, click on **Start with a free site**.
+
