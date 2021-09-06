@@ -68,19 +68,6 @@ To know more visit:
 ![ss 9](https://user-images.githubusercontent.com/90129714/132193558-536f6606-ca98-43dd-bab2-70643339295a.png)
 
 
-## How to Create WordPress Posts
-
-1. From your dashboard, click **Posts**.
-2. Now to create a new post, just click on the **Add new post**.
-
-![SS 10](https://user-images.githubusercontent.com/90129714/132194578-7c598b7e-3ae6-4574-a6dc-48a6f5c7cc1a.png)
-
-3. On the next page, you can add all kinds of content, including text, images, and more.
-4. Once done, click on the ‘Publish’ button on the top right.
-
-![SS 11](https://user-images.githubusercontent.com/90129714/132195191-d1f381ff-be7d-4111-bb7e-37dc4b044edb.png)
-
-
 ## How to Create a Menu
 
 1. Go to **Appearance>Menus** from your dashboard.
@@ -102,3 +89,26 @@ After that, add pages to your menu.
 
 6. Click on *Save Changes**.
 
+![SS 14](https://user-images.githubusercontent.com/90129714/132198161-62585160-20c5-4597-9909-fd1d1981962e.png)
+
+7. You can drag and order the menu items as you want.
+
+## How to Edit the Pages
+
+1. On your dashboard, click on **Pages**.
+2. click on 3 vertical dots on the right side of the page.
+3. Choose **Edit**.
+
+
+
+## How to Create WordPress Posts
+
+1. From your dashboard, click **Posts**.
+2. Now to create a new post, just click on the **Add new post**.
+
+![SS 10](https://user-images.githubusercontent.com/90129714/132194578-7c598b7e-3ae6-4574-a6dc-48a6f5c7cc1a.png)
+
+3. On the next page, you can add all kinds of content, including text, images, and more.
+4. Once done, click on the ‘Publish’ button on the top right.
+
+![SS 11](https://user-images.githubusercontent.com/90129714/132195191-d1f381ff-be7d-4111-bb7e-37dc4b044edb.png)
