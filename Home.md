@@ -85,3 +85,7 @@ To know more visit:
 
 1. Go to **Appearance>Menus** from your dashboard.
 
+![appearancetomenus](https://user-images.githubusercontent.com/90129714/132195870-5f3c819b-0f16-41b6-8131-5428dc038ecc.png)
+
+2. Click on **Create New Menu** and give a name to your menu.
+
