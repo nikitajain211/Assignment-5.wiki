@@ -203,4 +203,4 @@ Now that you have work around your Dashboard, let's choose a theme.
 
 
 
-_**NOTE- You can simply click on the links at the top to choose an option you are looking for in order to avoid scrolling down everything.**_
+_**NOTE- You can simply click on the links at the top to choose an option you need help with in order to avoid scrolling down everything.**_
