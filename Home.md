@@ -65,5 +65,15 @@ To know more visit:
 3. Select a layout of your choice or else a blank page.
 4. You can add content all you want and then press the ‘Publish’ button once you’re done.
 
+![ss 9](https://user-images.githubusercontent.com/90129714/132193558-536f6606-ca98-43dd-bab2-70643339295a.png)
+
+
+## How to Create WordPress Posts
+
+1. From your dashboard, click **Posts**.
+2. Now to create a new post, just click on the **Add new post**.
+
+
+
 
 
